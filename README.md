@@ -1,29 +1,16 @@
-# Build a Semantic Book Recommender with LLMs – Full Course
+ My Semantic Book Recommender Project with LLMs
 
-This repo contains all of the code to complete the freeCodeCamp course, "Build a Semantic Book Recommender with LLMs – Full Course". There are five components to this tutorial:
-* Text data cleaning (code in the notebook `data-exploration.ipynb`)
-* Semantic (vector) search and how to build a vector database (code in the notebook `vector-search.ipynb`). This allows users to find the most similar books to a natural language query (e.g., "a book about a person seeking revenge").
-* Doing text classification using zero-shot classification in LLMs (code in the notebook `text-classification.ipynb`). This allows us to classify the books as "fiction" or "non-fiction", creating a facet that users can filter the books on. 
-* Doing sentiment analysis using LLMs and extracting the emotions from text (code in the notebook `sentiment-analysis.ipynb`). This will allow users to sort books by their tone, such as how suspenseful, joyful or sad the books are.
-* Creating a web application using Gradio for users to get book recommendations (code in the file `gradio-dashboard.py`).
+I've put together all the code for building a semantic book recommender using large language models (LLMs). I structured it around five main parts that I worked on:
 
-This project was initially created in Python 3.11. In order to run the project, the following dependencies are required:
-* [kagglehub](https://pypi.org/project/kagglehub/)
-* [pandas](https://pypi.org/project/pandas/)
-* [matplotlib](https://pypi.org/project/matplotlib/)
-* [seaborn](https://pypi.org/project/seaborn/)
-* [python-dotenv](https://pypi.org/project/python-dotenv/)
-* [langchain-community](https://pypi.org/project/langchain-community/)
-* [langchain-opencv](https://pypi.org/project/langchain-opencv/)
-* [langchain-chroma](https://pypi.org/project/langchain-chroma/)
-* [transformers](https://pypi.org/project/transformers/)
-* [gradio](https://pypi.org/project/gradio/)
-* [notebook](https://pypi.org/project/notebook/)
-* [ipywidgets](https://pypi.org/project/ipywidgets/)
+1. Cleaning up the text data (you'll find the code in the notebook data-exploration.ipynb).
+2. Implementing semantic (vector) search and setting up a vector database (check out the notebook vector-search.ipynb). This lets you search for books that match natural language queries, like "a story about someone out for revenge."
+3. Using zero-shot classification with LLMs for text categorization (in the notebook text-classification.ipynb). I used this to tag books as "fiction" or "non-fiction," so you can filter recommendations easily.
+4. Performing sentiment analysis with LLMs to pull out emotions from the text (code's in sentiment-analysis.ipynb). This helps sort books by their vibe – think how suspenseful, happy, or melancholic they are.
+5. Building a simple web app with Gradio for interactive book recommendations (that's in the file gradio-dashboard.py).
 
-A requirements.txt file containing all the project dependencies is provided as part of this repo.
 
-In order to create your vector database, you'll need to create a .env file in your root directory containing your OpenAI API key. Instructions on how to do this are part of the tutorial.
+I've included a requirements.txt file with everything listed, so you can just run pip install -r requirements.txt to set it up.
 
-The data for this project can be downloaded from Kaggle. Instructions on how to do this are also in the repo.
+For the vector database part, make sure to create a .env file in the root folder with your OpenAI API key, like OPENAI_API_KEY=your-key-here. I explain the steps in the notebooks.
 
+The dataset I used comes from Kaggle.
